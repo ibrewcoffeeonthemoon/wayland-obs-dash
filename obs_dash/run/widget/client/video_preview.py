@@ -2,7 +2,7 @@ import asyncio
 import base64
 import logging
 from contextlib import asynccontextmanager
-from typing import AsyncIterator, Callable
+from typing import AsyncGenerator, Callable
 
 from simpleobsws import Request, WebSocketClient
 
@@ -61,7 +61,7 @@ class VideoPreviewer:
                 break
 
     @asynccontextmanager
-    async def run(self, conn: WebSocketClient) -> AsyncIterator[None]:
+    async def run(self, conn: WebSocketClient) -> AsyncGenerator[None]:
         try:
             if self._show_video:
                 # start the worker loop

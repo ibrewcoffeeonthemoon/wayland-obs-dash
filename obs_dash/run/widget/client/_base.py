@@ -3,7 +3,7 @@ import logging
 import threading
 from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import AsyncIterator, Callable
+from typing import AsyncGenerator, Callable
 
 from simpleobsws import IdentificationParameters, Request, WebSocketClient
 
@@ -92,7 +92,7 @@ class OBS_Client:
         self._set_css_classes('connected')
 
     @asynccontextmanager
-    async def _connection(self) -> AsyncIterator[WebSocketClient]:
+    async def _connection(self) -> AsyncGenerator[WebSocketClient]:
         try:
             await self._connect()
             yield self._ws
