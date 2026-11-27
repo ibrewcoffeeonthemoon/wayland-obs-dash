@@ -4,7 +4,7 @@ check-format:
 
 # type check
 check-types:
-    mypy .
+    uv run mypy .
 
 # all
 check-all: check-format check-types
