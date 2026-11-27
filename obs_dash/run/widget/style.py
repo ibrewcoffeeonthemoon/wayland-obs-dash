@@ -33,29 +33,31 @@ CSS = '''
         font-size: 24px;
         margin: auto;
     }
+    levelbar trough,
     levelbar block {
-        opacity: 0.8;
         border: none;
-        width: 10px;
-        min-width: 10px;
+        background-image: none;
+        box-shadow: none;
+        opacity: 1.0;
+        min-width: 7px;
     }
     levelbar trough {
-        border: none;
-        padding: 0px;
+        padding: 0;
         margin: 1px;
-        background-color: transparent;
     }
     levelbar block.empty {
         background-color: transparent;
-        border-color: transparent;
     }
-    levelbar block.low {
+    levelbar block.filled {
         background-color: #2ec27e; /* OBS Green */
     }
-    levelbar block.high {
+    levelbar block.filled.low {
+        background-color: #2ec27e; /* OBS Green */
+    }
+    levelbar block.filled.high {
         background-color: #f5c211; /* OBS Yellow */
     }
-    levelbar block.full {
+    levelbar block.filled.full {
         background-color: #e01b24; /* OBS Red */
     }
 '''
