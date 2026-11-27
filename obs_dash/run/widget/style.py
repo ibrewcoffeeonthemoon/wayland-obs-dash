@@ -36,8 +36,14 @@ CSS = '''
     levelbar block {
         opacity: 0.8;
         border: none;
-        width: 4px;
-        min-width: 4px;
+        width: 10px;
+        min-width: 10px;
+    }
+    levelbar trough {
+        border: none;
+        padding: 0px;
+        margin: 1px;
+        background-color: transparent;
     }
     levelbar block.empty {
         background-color: transparent;
