@@ -1,6 +1,6 @@
 import math
 from contextlib import asynccontextmanager
-from typing import AsyncIterator, Callable
+from typing import AsyncGenerator, Callable
 
 from simpleobsws import WebSocketClient
 
@@ -46,7 +46,7 @@ class AudioPreviewer:
         self._set_audio_levelbar_values(left, right)
 
     @asynccontextmanager
-    async def run(self, conn: WebSocketClient) -> AsyncIterator[None]:
+    async def run(self, conn: WebSocketClient) -> AsyncGenerator[None]:
         try:
             if self._show_audio:
                 # subscribe to InputVolumeMeters
