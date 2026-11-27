@@ -72,8 +72,8 @@ class OBS_Dash_Widget(Gtk.Application):
 
         # Add Conditional Preview Widget
         if self._show_video or self._show_audio:
-            self._preview_box.append(self._audio_levelbars[0])
             self._preview_box.append(self._video_picture)
+            self._preview_box.append(self._audio_levelbars[0])
             self._preview_box.append(self._audio_levelbars[1])
             self._box.append(self._preview_box)
 
