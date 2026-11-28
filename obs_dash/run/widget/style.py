@@ -39,7 +39,7 @@ CSS = '''
         background-image: none;
         box-shadow: none;
         opacity: 1.0;
-        min-width: 7px;
+        min-width: 4px;
         min-height: 0px;
     }
     levelbar trough {
