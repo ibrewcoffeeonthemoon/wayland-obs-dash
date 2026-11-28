@@ -37,8 +37,8 @@ class AudioPreviewer:
     async def _on_input_volume_meters(self, data: dict) -> None:
         # select the data matrix
         mul = data['inputs'][0]['inputLevelsMul']
-        # process values
-        linear_values = (mul[0][0], mul[1][0])
+        # process values (channels: [0] average, [1] post-filter peak, [2] pre-filter peak)
+        linear_values = (mul[0][1], mul[1][1])
         db_values = map(linear_to_db, linear_values)
         ui_values = map(db_to_ui_percent, db_values)
         left, right = next(ui_values), next(ui_values)
